@@ -6,3 +6,5 @@
 .cert-date { color: var(--muted); font-size: 0.95rem; }
 .cert-logo { height: 52px; width: auto; max-width: 70%; margin-bottom: 14px; object-fit: contain; object-position: left center; }
 .cert-actions { position: relative; display: flex; flex-wrap: wrap; gap: 10px; margin-top: auto; padding-top: 20px; }
+/* the fanned, rotated cards stick out before they settle; clip so they never widen the page on phones */
+#certificates { overflow-x: clip; }

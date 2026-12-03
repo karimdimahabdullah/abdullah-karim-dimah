@@ -6,7 +6,7 @@ import './Certificates.css'
 
 export default function Certificates() {
   const ref = useRef(null)
-  const inView = useInView(ref, 0.2)
+  const inView = useInView(ref, 0.05) // low threshold: the grid grows taller than the screen as certificates are added
   return (
     <section id="certificates" className="section">
       <div className="container">
