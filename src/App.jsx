@@ -11,6 +11,7 @@ import Hero from './components/Hero.jsx'
 import Nav from './components/Nav.jsx'
 import ProjectDialog from './components/ProjectDialog.jsx'
 import Projects from './components/Projects.jsx'
+import SearchDialog from './components/SearchDialog.jsx'
 
 const slugs = projects.map((p) => p.slug)
 
@@ -24,6 +25,7 @@ export default function App() {
   const [searchOpen, setSearchOpen] = useState(false)
   const [slug, setSlug] = useState(readSlug)
   const openSearch = useCallback(() => setSearchOpen(true), [])
+  const closeSearch = useCallback(() => setSearchOpen(false), [])
 
   useEffect(() => {
     const onKey = (e) => {
@@ -68,7 +70,7 @@ export default function App() {
       </main>
       <Footer />
       <ProjectDialog project={project} onClose={closeProject} />
-      <div hidden data-search-open={searchOpen} />
+      <SearchDialog open={searchOpen} onClose={closeSearch} />
     </>
   )
 }
