@@ -66,6 +66,7 @@ export default function ProjectDialog({ project, onClose }) {
           )}
 
           <div className="pd-body">
+            <div className="pd-main">
             <section>
               <h3>What it was</h3>
               <p>{project.summary}</p>
@@ -74,6 +75,8 @@ export default function ProjectDialog({ project, onClose }) {
               <h3>How I contributed</h3>
               <ul className="pd-list">{project.contributions.map((c) => <li key={c}>{c}</li>)}</ul>
             </section>
+            </div>
+            <aside className="pd-side">
             {project.impact.length > 0 && (
               <section>
                 <h3>Impact</h3>
@@ -84,6 +87,7 @@ export default function ProjectDialog({ project, onClose }) {
               <h3>Skills</h3>
               <ul className="chips">{project.skills.map((s) => <li className="chip" key={s}>{s}</li>)}</ul>
             </section>
+            </aside>
           </div>
 
           {items.length > 0 && (

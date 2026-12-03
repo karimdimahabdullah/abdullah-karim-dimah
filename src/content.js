@@ -92,6 +92,7 @@ export const experience = [
   },
   {
     id: 'zanne',
+    earlier: true,
     role: 'Co-Founder & Base Manager',
     org: 'Zanne Educational Program',
     period: '2020 to 2023',
@@ -101,6 +102,7 @@ export const experience = [
   },
   {
     id: 'teaching',
+    earlier: true,
     role: 'Teacher & Tutor',
     org: 'Grace Provider Academy · Fountain Gate International School',
     period: '2020 to 2023',
@@ -113,6 +115,7 @@ export const experience = [
   },
   {
     id: 'ymp',
+    earlier: true,
     role: 'Member of Parliament · Club General Secretary',
     org: 'Youth Model Parliament, Nandom SHS',
     period: '2019 to 2020',

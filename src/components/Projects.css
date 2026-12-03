@@ -5,14 +5,14 @@
 .folder-row > li { flex: 0 0 clamp(260px, 30vw, 340px); scroll-snap-align: start; opacity: 0; transform: translateX(48px); transition: opacity 0.6s var(--ease), transform 0.6s var(--ease); transition-delay: calc(var(--i) * 70ms); }
 .folder-row[data-in='true'] > li { opacity: 1; transform: none; }
 
-.folder { position: relative; display: block; aspect-ratio: 4 / 3.4; perspective: 900px; color: var(--ink); text-decoration: none; }
+.folder { display: flex; flex-direction: column; gap: 4px; color: var(--ink); text-decoration: none; }
 .folder:focus-visible { outline-offset: 6px; }
-.folder-back { position: absolute; inset: 14% 0 0; border-radius: 4px 12px 12px 12px; background: #dbe4fb; }
-.folder-tab { position: absolute; bottom: 100%; left: 0; height: 28px; padding: 4px 14px; border-radius: 10px 10px 0 0; background: #dbe4fb; color: #334155; font-size: 0.8rem; }
-.folder-paper { position: absolute; top: 20%; left: 7%; width: 86%; height: 58%; object-fit: cover; border-radius: 8px; box-shadow: 0 6px 16px -8px rgba(15, 23, 42, 0.4); transition: transform 0.5s var(--ease); }
-.folder-paper--text { display: grid; place-items: start center; padding: 14px 16px; background: var(--surface); color: var(--accent); font-family: var(--font-display); font-size: 1.05rem; line-height: 1.2; text-align: center; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-.folder-front { position: absolute; inset: auto 0 0; height: 58%; display: flex; flex-direction: column; justify-content: flex-end; gap: 4px; padding: 18px; border-radius: 12px; background: linear-gradient(#ffffff, #eef2fe); box-shadow: var(--shadow); transform-origin: bottom center; transition: transform 0.5s var(--ease); }
-.folder:hover .folder-front, .folder:focus-visible .folder-front { transform: rotateX(-22deg); }
-.folder:hover .folder-paper, .folder:focus-visible .folder-paper { transform: translateY(-18px); }
-.folder-title { font-family: var(--font-display); font-size: 1.35rem; line-height: 1.1; letter-spacing: -0.01em; }
+.folder-art { position: relative; display: block; aspect-ratio: 4 / 3.2; margin-bottom: 12px; perspective: 900px; }
+.folder-back { position: absolute; inset: 10% 0 0; border-radius: 4px 12px 12px 12px; background: #dbe4fb; }
+.folder-tab { position: absolute; bottom: 100%; left: 0; height: 26px; padding: 3px 14px; border-radius: 10px 10px 0 0; background: #dbe4fb; color: #334155; font-size: 0.8rem; }
+/* the photo is the folder's front face: it fills the folder and tips forward on hover */
+.folder-face { position: absolute; inset: 16% 3% 0; width: 94%; height: 84%; object-fit: cover; border-radius: 10px; box-shadow: 0 10px 24px -12px rgba(15, 23, 42, 0.45); transform-origin: bottom center; transition: transform 0.5s var(--ease), box-shadow 0.5s var(--ease); }
+.folder-face--text { display: flex; align-items: flex-end; padding: 20px; background: var(--surface); color: var(--ink); font-family: var(--font-display); font-size: 1.2rem; line-height: 1.2; }
+.folder:hover .folder-face, .folder:focus-visible .folder-face { transform: rotateX(-12deg) translateY(-4px); box-shadow: 0 18px 32px -14px rgba(15, 23, 42, 0.5); }
+.folder-title { font-family: var(--font-display); font-size: 1.3rem; line-height: 1.15; letter-spacing: -0.01em; }
 .folder-role { color: var(--muted); font-size: 0.9rem; }

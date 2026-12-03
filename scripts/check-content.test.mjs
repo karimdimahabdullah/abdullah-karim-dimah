@@ -55,3 +55,9 @@ test('skills: two large and four small, each with content and a real evidence li
     if (s.image) assert.ok(inPublic(s.image), s.image)
   }
 })
+
+test('pre-university roles fold into an Earlier group; the main timeline opens with Find X', () => {
+  const earlier = content.experience.filter((e) => e.earlier).map((e) => e.id)
+  assert.deepEqual(earlier, ['zanne', 'teaching', 'ymp'])
+  assert.equal(content.experience.find((e) => !e.earlier).id, 'find-x')
+})
