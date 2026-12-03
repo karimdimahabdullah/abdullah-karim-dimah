@@ -28,6 +28,8 @@ test('every file the site links to exists in public/', () => {
   if (content.site.cv) assert.ok(inPublic(content.site.cv), content.site.cv)
   for (const c of content.certificates) assert.ok(inPublic(c.file), c.file)
   for (const c of content.certificates) assert.ok(c.logo && inPublic(c.logo), `${c.slug} logo: ${c.logo}`)
+  for (const e of content.education) if (e.logo) assert.ok(inPublic(e.logo), e.logo)
+  assert.ok(content.education.find((e) => e.school.includes('UMaT'))?.logo, 'UMaT education entry has a logo')
   assert.ok(inPublic(media.profile.src), media.profile.src)
   for (const items of Object.values(media.projects)) for (const m of items) assert.ok(inPublic(m.src), m.src)
 })

@@ -18,7 +18,7 @@ export const site = {
 }
 
 export const education = [
-  { school: 'University of Mines and Technology (UMaT), Tarkwa', detail: 'BSc Electrical and Electronic Engineering · 2023 – 2027 (expected) · CWA 80.20, First Class' },
+  { school: 'University of Mines and Technology (UMaT), Tarkwa', detail: 'BSc Electrical and Electronic Engineering · 2023 – 2027 (expected) · CWA 80.20, First Class', logo: '/logos/umat.png' },
   { school: 'Nandom Senior High School, Nandom', detail: 'General Science · 2017 – 2020' },
 ]
 

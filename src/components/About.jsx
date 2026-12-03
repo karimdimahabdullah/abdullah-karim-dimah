@@ -45,7 +45,10 @@ export default function About() {
           </div>
           <ul className="about-edu">
             {education.map((e) => (
-              <li key={e.school} className="card"><strong>{e.school}</strong><span>{e.detail}</span></li>
+              <li key={e.school} className="card">
+                {e.logo && <img className="about-edu-logo" src={e.logo} alt="" width="40" height="50" loading="lazy" />}
+                <div><strong>{e.school}</strong><span>{e.detail}</span></div>
+              </li>
             ))}
           </ul>
         </Reveal>
