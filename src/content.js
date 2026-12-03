@@ -314,6 +314,7 @@ export const courseGroups = [
     courses: [
       c('Applied Electricity', 'Y1 S1'), c('Transformers & DC Machines', 'Y2 S1'), c('AC Machines', 'Y3 S1'),
       c('Power Generation & Supply', 'Y3 S1'), c('Power Electronics', 'Y3 S1'), c('Utilisation of Electrical Power', 'Y3 S2'),
+      c('Power System Protection & Control', 'Y4 S1'), c('High Voltage Engineering', 'Y4 S1'),
     ],
   },
   {
@@ -358,6 +359,18 @@ export const courseGroups = [
       c('Environmental Management', 'Y3 S1'), c('Basic Communication & Systems', 'Y3 S2'), c('Business Entrepreneurship', 'Y3 S2'),
     ],
   },
+]
+
+// Shown first in Courses: the path toward power systems protection and relay engineering.
+export const focusCourses = [
+  'Power System Protection & Control',
+  'High Voltage Engineering',
+  'Power Generation & Supply',
+  'Power Electronics',
+  'AC Machines',
+  'Transformers & DC Machines',
+  'Control Systems',
+  'Utilisation of Electrical Power',
 ]
 
 export const certificates = [

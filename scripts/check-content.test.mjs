@@ -61,3 +61,10 @@ test('pre-university roles fold into an Earlier group; the main timeline opens w
   assert.deepEqual(earlier, ['zanne', 'teaching', 'ymp'])
   assert.equal(content.experience.find((e) => !e.earlier).id, 'find-x')
 })
+
+test('focus courses all exist in the course list, led by the Year 4 protection courses', () => {
+  const all = content.courseGroups.flatMap((g) => g.courses.map((c) => c.name))
+  for (const name of content.focusCourses) assert.ok(all.includes(name), name)
+  assert.deepEqual(content.focusCourses.slice(0, 2), ['Power System Protection & Control', 'High Voltage Engineering'])
+  assert.ok(content.focusCourses.length >= 6 && content.focusCourses.length <= 8)
+})
