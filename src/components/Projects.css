@@ -1,9 +1,6 @@
-.row-arrows { display: flex; gap: 8px; }
-.row-arrows button { display: grid; place-items: center; width: 44px; height: 44px; border: 0; border-radius: 50%; background: var(--surface); box-shadow: var(--shadow); cursor: pointer; }
-
-.folder-row { display: flex; gap: 24px; overflow-x: auto; overscroll-behavior-x: contain; scroll-snap-type: x mandatory; list-style: none; margin: 0; padding: 40px max(20px, calc((100% - var(--max)) / 2)) 32px; scroll-padding-inline: max(20px, calc((100% - var(--max)) / 2)); scrollbar-width: thin; }
-.folder-row > li { flex: 0 0 clamp(260px, 30vw, 340px); scroll-snap-align: start; opacity: 0; transform: translateX(48px); transition: opacity 0.6s var(--ease), transform 0.6s var(--ease); transition-delay: calc(var(--i) * 70ms); }
-.folder-row[data-in='true'] > li { opacity: 1; transform: none; }
+.folder-strip { padding-block: 40px 32px; }
+.folder-strip .marquee-row { gap: 24px; padding-right: 24px; }
+.folder-strip .marquee-row > li { flex: 0 0 clamp(240px, 26vw, 300px); }
 
 .folder { display: flex; flex-direction: column; gap: 4px; color: var(--ink); text-decoration: none; }
 .folder:focus-visible { outline-offset: 6px; }

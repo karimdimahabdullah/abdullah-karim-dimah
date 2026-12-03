@@ -1,32 +1,30 @@
 import { useRef } from 'react'
 import { projects } from '../content.js'
 import media from '../media.json'
-import { useInView } from '../useInView.js'
-import { ArrowIcon } from './Icons.jsx'
 import ProjectFolder from './ProjectFolder.jsx'
+import { useMarquee } from '../useMarquee.js'
 import './Projects.css'
 
 export default function Projects({ openSlug }) {
-  const rowRef = useRef(null)
-  const inView = useInView(rowRef)
-  const scroll = (dir) => rowRef.current.scrollBy({ left: dir * rowRef.current.clientWidth * 0.8, behavior: 'smooth' })
+  const ref = useRef(null)
+  useMarquee(ref)
+  const row = (copy) => projects.map((p) => (
+    <li key={p.slug}>
+      <ProjectFolder project={p} cover={media.projects[p.slug]?.find((m) => m.type === 'image')} isOpen={openSlug === p.slug} copy={copy} />
+    </li>
+  ))
 
   return (
     <section id="projects" className="section">
-      <div className="container section-head">
+      <div className="container">
         <h2 className="section-title">Projects. <span className="muted">Open a folder to see what each one was and what I did.</span></h2>
-        <div className="row-arrows">
-          <button onClick={() => scroll(-1)} aria-label="Scroll projects left"><ArrowIcon dir="left" /></button>
-          <button onClick={() => scroll(1)} aria-label="Scroll projects right"><ArrowIcon /></button>
+      </div>
+      <div ref={ref} className="marquee folder-strip">
+        <div className="marquee-track">
+          <ul className="marquee-row" aria-label="Projects">{row(false)}</ul>
+          <ul className="marquee-row" aria-hidden="true">{row(true)}</ul>
         </div>
       </div>
-      <ul ref={rowRef} className="folder-row" data-in={inView} aria-label="Projects">
-        {projects.map((p, i) => (
-          <li key={p.slug} style={{ '--i': i }}>
-            <ProjectFolder project={p} cover={media.projects[p.slug]?.find((m) => m.type === 'image')} isOpen={openSlug === p.slug} />
-          </li>
-        ))}
-      </ul>
     </section>
   )
 }
