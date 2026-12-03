@@ -16,7 +16,7 @@ export default function Certificates() {
             <li key={c.slug} className="cert card" style={{ '--i': i, '--n': certificates.length }}>
               <img className="cert-logo" src={c.logo} alt={`${c.issuer} logo`} loading="lazy" />
               <h3>{c.title}</h3>
-              <p className="cert-date">{c.issuer} · {c.date}</p>
+              <p className="cert-date">{c.date ? `${c.issuer} · ${c.date}` : c.issuer}</p>
               <div className="cert-actions">
                 <a className="btn btn-ghost" href={c.file} target="_blank" rel="noopener">View<span className="visually-hidden"> {c.title}</span></a>
                 <a className="btn btn-ghost" href={c.file} download><DownloadIcon />Download<span className="visually-hidden"> {c.title}</span></a>

@@ -377,6 +377,9 @@ export const certificates = [
   { slug: 'era-axis', title: 'Software Development Bootcamp', issuer: 'ERA Axis', date: '13 Oct 2026', file: '/certificates/era-axis-software-development.pdf', logo: '/logos/era-axis.png' },
   { slug: 'techcrush', title: 'Backend Development (15-week bootcamp)', issuer: 'TechCrush', date: '22 Oct 2026', file: '/certificates/techcrush-backend-development.pdf', logo: '/logos/techcrush.png' },
   { slug: 'ymp', title: 'Member of Parliament, Sissala East (appointment)', issuer: 'Youth Model Parliament', date: '27 Sep 2022', file: '/certificates/youth-model-parliament-appointment.pdf', logo: '/logos/ymp.png' },
+  { slug: 'unicef', title: 'Engaged and Heard! Training on Adolescent Participation and Civic Engagement', issuer: 'UNICEF', date: '22 Sep 2022', file: '/certificates/unicef-engaged-and-heard.pdf', logo: '/logos/unicef.png' },
+  { slug: 'science-maths-club', title: 'Certificate of Honour: General Secretary & Competitor', issuer: 'Science & Maths Club, Nandom SHS', date: '2019/2020 academic year', file: '/certificates/science-maths-club-honour.pdf', logo: '/logos/nandom-shs.png' },
+  { slug: 'yel-citation', title: 'Citation for exceptional performance', issuer: 'Youth Excellence League, The BEIGE Foundation', date: '', file: '/certificates/yel-citation.jpg', logo: '/logos/yel.png' },
 ]
 
 export const skills = [

@@ -1,6 +1,7 @@
 import sharp from 'sharp'
 import { copyFile, mkdir, readdir, rm, stat, writeFile } from 'node:fs/promises'
 import { extname, join } from 'node:path'
+import { existsSync } from 'node:fs'
 import { fileURLToPath } from 'node:url'
 import { dedupeBySize, pickEvenly } from './media-utils.mjs'
 
@@ -30,6 +31,9 @@ const CERTIFICATES = {
   'era-axis-software-development.pdf': 'certificates/ERA-AXIS-Certificate-frontend dev.pdf',
   'techcrush-backend-development.pdf': 'certificates/Tech-Crush Backend Dev.pdf',
   'youth-model-parliament-appointment.pdf': 'certificates/YMC CONFIRMATION LETTER.pdf',
+  'unicef-engaged-and-heard.pdf': 'certificates/New folder/Engaged and Heard_Course certificate.pdf',
+  'science-maths-club-honour.pdf': 'certificates/New folder/SCIENCE AND MATHS CERT.pdf',
+  'yel-citation.jpg': 'certificates/New folder/Citation.jpeg',
 }
 
 async function listFiles(dirs) {
@@ -54,7 +58,6 @@ async function toWebp(input, output, width) {
 }
 
 await rm(join(PUBLIC, 'media'), { recursive: true, force: true })
-await rm(join(PUBLIC, 'certificates'), { recursive: true, force: true })
 await mkdir(join(PUBLIC, 'media'), { recursive: true })
 
 const manifest = { profile: null, projects: {} }
@@ -98,7 +101,11 @@ for (const [slug, { dirs, pick }] of Object.entries(PROJECTS)) {
 }
 
 await mkdir(join(PUBLIC, 'certificates'), { recursive: true })
-for (const [out, src] of Object.entries(CERTIFICATES)) await copyFile(join(SRC, src), join(PUBLIC, 'certificates', out))
+// copy only missing files: public/ may hold hand-optimised versions (techcrush PDF was flattened from 4.8 MB to 391 KB)
+for (const [out, src] of Object.entries(CERTIFICATES)) {
+  const dest = join(PUBLIC, 'certificates', out)
+  if (!existsSync(dest)) await copyFile(join(SRC, src), dest)
+}
 
 await writeFile(MANIFEST, JSON.stringify(manifest, null, 2) + '\n')
 console.log('wrote src/media.json')
