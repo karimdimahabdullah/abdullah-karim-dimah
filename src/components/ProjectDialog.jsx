@@ -6,6 +6,7 @@ import './ProjectDialog.css'
 
 export default function ProjectDialog({ project, onClose }) {
   const ref = useRef(null)
+  const galleryRef = useRef(null)
   const [lightbox, setLightbox] = useState(null) // { slug, index }
 
   useEffect(() => {
@@ -19,6 +20,17 @@ export default function ProjectDialog({ project, onClose }) {
   const images = items.filter((m) => m.type === 'image')
   const shown = project && lightbox?.slug === project.slug ? images[lightbox.index] : null
   const step = (d) => setLightbox((lb) => ({ ...lb, index: (lb.index + d + images.length) % images.length }))
+  const closePhoto = () => {
+    const i = lightbox.index
+    setLightbox(null)
+    // focus goes back to the thumbnail that opened the viewer
+    setTimeout(() => galleryRef.current?.querySelectorAll('.pd-thumb')[i]?.focus())
+  }
+  // replace (not push) so Back after browsing projects closes the dialog instead of revisiting each one
+  const goReplace = (e) => {
+    e.preventDefault()
+    window.location.replace(e.currentTarget.href)
+  }
   const at = projects.indexOf(project)
   const prev = projects[(at - 1 + projects.length) % projects.length]
   const next = projects[(at + 1) % projects.length]
@@ -35,12 +47,13 @@ export default function ProjectDialog({ project, onClose }) {
       onCancel={(e) => {
         if (shown) {
           e.preventDefault()
-          setLightbox(null)
+          closePhoto()
         }
       }}
     >
       {project && (
         <article>
+          <div className="pd-content" inert={Boolean(shown)}>
           <button className="pd-close" onClick={onClose} aria-label="Close project"><CloseIcon /></button>
           <header className="pd-head">
             <p className="eyebrow">{project.org} · {project.period}</p>
@@ -76,7 +89,7 @@ export default function ProjectDialog({ project, onClose }) {
           {items.length > 0 && (
             <section className="pd-gallery" aria-label="Photos and video">
               <h3>Photos</h3>
-              <ul>
+              <ul ref={galleryRef}>
                 {items.map((m) => (
                   <li key={m.src}>
                     {m.type === 'video' ? (
@@ -93,16 +106,25 @@ export default function ProjectDialog({ project, onClose }) {
           )}
 
           <nav className="pd-nav" aria-label="Other projects">
-            <a href={`#/project/${prev.slug}`}><ArrowIcon dir="left" />{prev.title}</a>
-            <a href={`#/project/${next.slug}`}>{next.title}<ArrowIcon /></a>
+            <a href={`#/project/${prev.slug}`} onClick={goReplace}><ArrowIcon dir="left" />{prev.title}</a>
+            <a href={`#/project/${next.slug}`} onClick={goReplace}>{next.title}<ArrowIcon /></a>
           </nav>
+          </div>
 
           {shown && (
-            <div className="lightbox" role="group" aria-label="Photo viewer">
+            <div
+              className="lightbox"
+              role="group"
+              aria-label="Photo viewer"
+              onKeyDown={(e) => {
+                if (e.key === 'ArrowLeft') step(-1)
+                if (e.key === 'ArrowRight') step(1)
+              }}
+            >
               <img src={shown.src} width={shown.w} height={shown.h} alt={`${project.title}, photo ${lightbox.index + 1} of ${images.length}`} />
               <button className="lb-btn lb-prev" onClick={() => step(-1)} aria-label="Previous photo"><ArrowIcon dir="left" /></button>
               <button className="lb-btn lb-next" onClick={() => step(1)} aria-label="Next photo"><ArrowIcon /></button>
-              <button className="lb-btn lb-close" onClick={() => setLightbox(null)} aria-label="Close photo" autoFocus><CloseIcon /></button>
+              <button className="lb-btn lb-close" onClick={closePhoto} aria-label="Close photo" autoFocus><CloseIcon /></button>
             </div>
           )}
         </article>

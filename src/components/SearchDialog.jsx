@@ -50,11 +50,20 @@ export default function SearchDialog({ open, onClose }) {
   }
 
   return (
-    <dialog ref={ref} className="search-dialog" aria-label="Search the site" onClose={close}>
+    <dialog
+      ref={ref}
+      className="search-dialog"
+      aria-label="Search the site"
+      onClose={close}
+      onClick={(e) => {
+        if (e.target === ref.current) close() // click on the backdrop, outside the box
+      }}
+    >
       <div className="search-field">
         <SearchIcon />
         <input
           type="search"
+          aria-label="Search projects, courses and certificates"
           role="combobox"
           aria-expanded={results.length > 0}
           aria-controls="search-results"
@@ -70,7 +79,7 @@ export default function SearchDialog({ open, onClose }) {
         />
         <kbd>Esc</kbd>
       </div>
-      {query.trim() && results.length === 0 && <p className="search-empty" role="status">No results for “{query.trim()}”</p>}
+      <p className="search-empty" role="status">{query.trim() && results.length === 0 ? `No results for “${query.trim()}”` : ''}</p>
       <ul id="search-results" role="listbox" className="search-results">
         {results.map((r, i) => (
           <li key={`${r.href}-${i}`} id={`sr-${i}`} role="option" aria-selected={i === active} onMouseEnter={() => setActive(i)} onClick={() => go(r)}>

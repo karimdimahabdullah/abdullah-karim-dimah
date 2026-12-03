@@ -1,16 +1,28 @@
-# React + Vite
+# Abdullah Karim Dimah — Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Personal portfolio of Abdullah Karim Dimah, final-year Electrical & Electronic Engineering student at the University of Mines and Technology (UMaT), Ghana.
 
-Currently, two official plugins are available:
+**Live site:** https://abdullah-karim-dimah.pages.dev/
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Projects, experience, courses, certificates and a downloadable CV, with site-wide search (`Ctrl K`).
 
-## React Compiler
+## Built with
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+React 19 and Vite, plain CSS, no UI or animation library. Hosted on Cloudflare Pages, which rebuilds the site on every push to `main`.
 
-## Expanding the ESLint configuration
+## Updating the content
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+| To change | Edit | Then run |
+|---|---|---|
+| Any text (projects, experience, courses, certificates) | `src/content.js` | — |
+| The CV | `cv/cv.html` | `node scripts/build-cv.mjs` |
+| Project photos | `pick` lists in `scripts/prepare-media.mjs` | `npm run media -- "<path to source photos>"` |
+
+## Local development
+
+```bash
+npm install
+npm run dev      # http://localhost:5173
+npm test         # content and search tests
+npm run build    # production build in dist/
+```

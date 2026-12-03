@@ -12,3 +12,4 @@
 .search-results li[aria-selected='true'] { background: var(--accent-soft); }
 .sr-type { flex: 0 0 88px; font-size: 0.75rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
 .search-empty { padding: 20px 16px; color: var(--muted); }
+.search-empty:empty { display: none; }
