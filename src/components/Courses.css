@@ -1,0 +1,7 @@
+.course-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 20px; }
+.course-group { padding: 24px; }
+.course-group h3 { margin-bottom: 16px; }
+.chip-tag { font-size: 0.72rem; font-weight: 500; color: var(--accent); }
+.course-more { margin-top: 28px; }
+.course-more summary { cursor: pointer; padding: 8px 0; color: var(--accent); font-weight: 500; }
+.course-more .chips { margin-top: 12px; }
