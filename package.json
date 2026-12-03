@@ -7,7 +7,9 @@
     "dev": "vite",
     "build": "vite build",
     "lint": "eslint .",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "test": "node --test \"src/**/*.test.js\" \"scripts/**/*.test.mjs\"",
+    "media": "node scripts/prepare-media.mjs"
   },
   "dependencies": {
     "react": "^19.3.1",
