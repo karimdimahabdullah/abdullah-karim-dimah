@@ -4,7 +4,7 @@ export const site = {
   name: 'Abdullah Karim Dimah',
   title: 'Electrical & Electronic Engineering · UMaT',
   tagline:
-    'Final-year Electrical and Electronic Engineering student. I install and test electrical systems, teach Arduino and electronics, and lead community education projects. My goal is power systems engineering in protection and relays.',
+    'I install and test electrical systems, teach Arduino and electronics, and lead community education projects. My goal is power systems engineering in protection and relays.',
   summary: [
     'I am a final-year engineering student at the University of Mines and Technology, Tarkwa, and I like turning problems people face into practical solutions.',
     'I have wired houses with Find X Power Systems, taught Arduino to hundreds of students, built backend systems, and co-founded an education program in my home district. I want to become a power systems engineer in protection and relays, with my theory backed by real site experience.',
@@ -18,8 +18,8 @@ export const site = {
 }
 
 export const education = [
-  { school: 'University of Mines and Technology (UMaT), Tarkwa', detail: 'BSc Electrical and Electronic Engineering · 2023 – 2027 (expected) · CWA 80.20, First Class', logo: '/logos/umat.png' },
-  { school: 'Nandom Senior High School, Nandom', detail: 'General Science · 2017 – 2020', logo: '/logos/nandom-shs.png' },
+  { school: 'University of Mines and Technology (UMaT), Tarkwa', detail: 'BSc Electrical and Electronic Engineering · 2023 to 2027 (expected) · CWA 80.20, First Class', logo: '/logos/umat.png' },
+  { school: 'Nandom Senior High School, Nandom', detail: 'General Science · 2017 to 2020', logo: '/logos/nandom-shs.png' },
 ]
 
 export const stats = [
@@ -34,7 +34,7 @@ export const experience = [
     id: 'find-x',
     role: 'Electrical Installation Intern, now part-time',
     org: 'Find X Power Systems',
-    period: 'Sep 2026 – present',
+    period: 'Sep 2026 to present',
     bullets: [
       'Wired sockets, lighting, water heaters, and fan and AC switches on a guest-house project, then finished most of the remaining rooms on my own.',
       'Installed a distribution board, earthed a full house, ran continuity and earth tests, and helped install two supply poles.',
@@ -46,7 +46,7 @@ export const experience = [
     id: 'era-tech',
     role: 'Technician & Training Executive',
     org: 'ERA Axis',
-    period: 'Nov 2026 – Jul 2027',
+    period: 'Nov 2026 to Jul 2027',
     bullets: [
       'Inspect and troubleshoot Arduino kits and ERA dev boards before and after every session.',
       'Prepare session guides and projects, brief tutors, and run a feedback process for facilitators and students.',
@@ -58,7 +58,7 @@ export const experience = [
     id: 'era-facilitator',
     role: 'STEM/Robotics Facilitator',
     org: 'ERA Axis',
-    period: 'Jun 2026 – Jun 2027',
+    period: 'Jun 2026 to Jun 2027',
     bullets: [
       'Teach Arduino to 50+ students from Years 1 to 4 in two 2-hour sessions every week.',
       'Mentor two student teams; led a 4-member team that built an automatic irrigation system for dry-season crops.',
@@ -70,7 +70,7 @@ export const experience = [
     id: 'waaw',
     role: 'Project Engineer & Arduino Instructor',
     org: 'WAAW Foundation',
-    period: 'Jun – Aug 2026',
+    period: 'Jun to Aug 2026',
     bullets: [
       'Taught Arduino to 200+ senior high students, over 60% of them female, using a sonar prototype our team built.',
       'Ran light-sensing and automatic-dustbin sessions at one junior high and three basic schools.',
@@ -94,7 +94,7 @@ export const experience = [
     id: 'zanne',
     role: 'Co-Founder & Base Manager',
     org: 'Zanne Educational Program',
-    period: '2020 – 2023',
+    period: '2020 to 2023',
     bullets: ['Co-founded and ran an initiative in Tumu that mentored 250+ final-year basic school students.'],
     skills: ['Leadership', 'Program management'],
     project: 'zanne',
@@ -103,7 +103,7 @@ export const experience = [
     id: 'teaching',
     role: 'Teacher & Tutor',
     org: 'Grace Provider Academy · Fountain Gate International School',
-    period: '2020 – 2023',
+    period: '2020 to 2023',
     bullets: [
       'Taught Integrated Science to 200+ JHS students and launched a schoolwide quiz competition.',
       'Taught 50+ Basic 6 learners and typed, formatted and proofread all of the school’s examination papers.',
@@ -115,7 +115,7 @@ export const experience = [
     id: 'ymp',
     role: 'Member of Parliament · Club General Secretary',
     org: 'Youth Model Parliament, Nandom SHS',
-    period: '2019 – 2020',
+    period: '2019 to 2020',
     bullets: [
       'Reviewed national policies and reported back to authorities at Sissala East district level.',
       'Wrote to the school administration to organise mathematics and science competitions.',
@@ -131,7 +131,7 @@ export const projects = [
     title: 'Find X Power Systems',
     org: 'Find X Power Systems',
     role: 'Electrical installation intern, now part-time',
-    period: 'Sep 2026 – present',
+    period: 'Sep 2026 to present',
     year: '2026',
     summary:
       'Find X Power Systems is a start-up electrical installation company. I joined as an intern on 1 September 2026 and stayed on part-time after the internship ended on 9 October. Most of my work has been on a guest-house project and on new houses.',
@@ -155,7 +155,7 @@ export const projects = [
     title: 'ERA Axis STEM & Robotics',
     org: 'ERA Axis',
     role: 'STEM/Robotics facilitator; Technician & Training Executive',
-    period: 'Jun 2026 – Jul 2027',
+    period: 'Jun 2026 to Jul 2027',
     year: '2026',
     summary:
       'ERA Axis is an ed-tech company that partners with Mastercard to teach STEM to more than 8,000 learners at universities including KNUST and UMaT. I run Arduino sessions at UMaT and look after the kits and session plans the other facilitators use.',
@@ -175,7 +175,7 @@ export const projects = [
     title: 'WAAW Foundation: Women in STEM',
     org: 'WAAW Foundation',
     role: 'Project engineer & Arduino instructor',
-    period: 'Jun – Aug 2026',
+    period: 'Jun to Aug 2026',
     year: '2026',
     summary:
       'WAAW Foundation works to bring more girls and young women into STEM. Our university team built working prototypes and took them into senior high, junior high and basic schools to teach the electronics and code behind them.',
@@ -193,7 +193,7 @@ export const projects = [
     title: 'Zanne Educational Program',
     org: 'Zanne Educational Program, Tumu',
     role: 'Co-founder & base manager',
-    period: '2020 – 2023',
+    period: '2020 to 2023',
     year: '2020',
     summary: 'A community education initiative in Tumu that I co-founded to mentor final-year basic school students preparing for the BECE.',
     contributions: [
@@ -210,7 +210,7 @@ export const projects = [
     title: 'Mastercard Community Development Project',
     org: 'Mastercard community development project',
     role: 'Instructor',
-    period: '2021 – 2022',
+    period: '2021 to 2022',
     year: '2021',
     summary: 'A community development project for women and teenagers that taught practical production skills.',
     contributions: ['Trained 12+ women to produce liquid soap and shower gel.'],
@@ -222,7 +222,7 @@ export const projects = [
     title: 'TIME Project',
     org: 'TIME Project',
     role: 'Instructor & slide designer',
-    period: '2021 – 2022',
+    period: '2021 to 2022',
     year: '2021',
     summary: 'A project that prepared final-year WASSCE candidates to use their CASIO calculators well in the mathematics exam.',
     contributions: [
@@ -237,7 +237,7 @@ export const projects = [
     title: 'Grace Provider Academy & Fountain Gate',
     org: 'Grace Provider Academy · Fountain Gate International School',
     role: 'Teacher & tutor',
-    period: '2020 – 2023',
+    period: '2020 to 2023',
     year: '2020',
     summary: 'Before university I taught at two schools: Integrated Science at Grace Provider Academy and Basic 6 at Fountain Gate International School.',
     contributions: [
@@ -271,7 +271,7 @@ export const projects = [
     title: 'UNIHUBS (Erasmus+)',
     org: 'UNIHUBS Project, EU-funded Erasmus+',
     role: 'Team lead, business development',
-    period: 'Aug – Sep 2026',
+    period: 'Aug to Sep 2026',
     year: '2026',
     summary:
       'UNIHUBS is an EU-funded Erasmus+ project linking universities with industry on digital skills, entrepreneurship and job readiness. It ran a brokerage event and a five-week innovation program.',

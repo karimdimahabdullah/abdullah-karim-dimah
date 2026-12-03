@@ -11,7 +11,7 @@ export default function Footer() {
     <footer id="contact" className="footer section">
       <div className="container">
         <div className="contact-panel">
-          <h2 className="section-title">Let’s work together. <span className="muted">Open to graduate study, internships and engineering roles.</span></h2>
+          <h2 className="section-title">Get in touch. <span className="muted">Open to graduate study, internships and engineering roles.</span></h2>
           {site.email && <a className="contact-email" href={`mailto:${site.email}`}>{site.email}</a>}
           <div className="contact-actions">
             {site.cv && <a className="btn btn-primary" href={site.cv} download><DownloadIcon />Download CV</a>}
