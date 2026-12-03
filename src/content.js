@@ -358,7 +358,7 @@ export const courseGroups = [
 ]
 
 export const certificates = [
-  { slug: 'era-axis', title: 'Software Development Bootcamp', issuer: 'ERA Axis', date: '13 Oct 2026', file: '/certificates/era-axis-software-development.pdf' },
-  { slug: 'techcrush', title: 'Backend Development (15-week bootcamp)', issuer: 'TechCrush', date: '22 Oct 2026', file: '/certificates/techcrush-backend-development.pdf' },
-  { slug: 'ymp', title: 'Member of Parliament, Sissala East (appointment)', issuer: 'Youth Model Parliament', date: '27 Sep 2022', file: '/certificates/youth-model-parliament-appointment.pdf' },
+  { slug: 'era-axis', title: 'Software Development Bootcamp', issuer: 'ERA Axis', date: '13 Oct 2026', file: '/certificates/era-axis-software-development.pdf', logo: '/logos/era-axis.png' },
+  { slug: 'techcrush', title: 'Backend Development (15-week bootcamp)', issuer: 'TechCrush', date: '22 Oct 2026', file: '/certificates/techcrush-backend-development.pdf', logo: '/logos/techcrush.png' },
+  { slug: 'ymp', title: 'Member of Parliament, Sissala East (appointment)', issuer: 'Youth Model Parliament', date: '27 Sep 2022', file: '/certificates/youth-model-parliament-appointment.pdf', logo: '/logos/ymp.png' },
 ]

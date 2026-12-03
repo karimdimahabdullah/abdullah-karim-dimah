@@ -4,8 +4,6 @@ import { useInView } from '../useInView.js'
 import { DownloadIcon } from './Icons.jsx'
 import './Certificates.css'
 
-const initials = (s) => s.split(/\s+/).map((w) => w[0]).join('').slice(0, 3).toUpperCase()
-
 export default function Certificates() {
   const ref = useRef(null)
   const inView = useInView(ref, 0.2)
@@ -22,7 +20,7 @@ export default function Certificates() {
         <ul ref={ref} className="cert-grid" data-in={inView}>
           {certificates.map((c, i) => (
             <li key={c.slug} className="cert card" style={{ '--i': i, '--n': certificates.length }}>
-              <span className="cert-seal" aria-hidden="true">{initials(c.issuer)}</span>
+              <img className="cert-logo" src={c.logo} alt={`${c.issuer} logo`} loading="lazy" />
               <p className="cert-issuer">{c.issuer}</p>
               <h3>{c.title}</h3>
               <p className="cert-date">{c.date}</p>
