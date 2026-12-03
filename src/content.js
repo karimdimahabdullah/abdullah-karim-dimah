@@ -9,9 +9,9 @@ export const site = {
     'I am a final-year engineering student at the University of Mines and Technology, Tarkwa, and I like turning problems people face into practical solutions.',
     'I have wired houses with Find X Power Systems, taught Arduino to hundreds of students, built backend systems, and co-founded an education program in my home district. I want to become a power systems engineer in protection and relays, with my theory backed by real site experience.',
   ],
-  email: '', // owner types their public contact address here (Task 11, Step 1); empty hides the link
+  email: 'karimdimahabdullah0@gmail.com', // owner types their public contact address here (Task 11, Step 1); empty hides the link
   location: 'Tarkwa, Ghana',
-  cv: null, // set to '/cv.pdf' once a public CV (no home address or phone numbers) is in public/
+  cv: '/cv.pdf', // built from cv/cv.html by: node scripts/build-cv.mjs
   linkedin: '',
   github: '',
   updated: '2026-12-03',
