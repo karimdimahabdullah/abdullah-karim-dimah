@@ -1,0 +1,439 @@
+{
+  "profile": {
+    "src": "/media/profile.webp",
+    "w": 900,
+    "h": 1200
+  },
+  "projects": {
+    "era-axis": [
+      {
+        "type": "image",
+        "src": "/media/era-axis/01.webp",
+        "w": 1600,
+        "h": 1200,
+        "source": "WhatsApp Image 2026-12-02 at 7.38.35 PM.jpeg"
+      },
+      {
+        "type": "image",
+        "src": "/media/era-axis/02.webp",
+        "w": 1600,
+        "h": 1200,
+        "source": "WhatsApp Image 2026-12-02 at 10.26.39 PM.jpeg"
+      },
+      {
+        "type": "image",
+        "src": "/media/era-axis/03.webp",
+        "w": 810,
+        "h": 1080,
+        "source": "WhatsApp Image 2026-12-02 at 10.26.30 PM.jpeg"
+      },
+      {
+        "type": "image",
+        "src": "/media/era-axis/04.webp",
+        "w": 810,
+        "h": 1080,
+        "source": "WhatsApp Image 2026-12-02 at 10.26.35 PM.jpeg"
+      },
+      {
+        "type": "image",
+        "src": "/media/era-axis/05.webp",
+        "w": 1600,
+        "h": 1200,
+        "source": "WhatsApp Image 2026-12-02 at 10.26.38 PM.jpeg"
+      },
+      {
+        "type": "image",
+        "src": "/media/era-axis/06.webp",
+        "w": 1600,
+        "h": 1200,
+        "source": "WhatsApp Image 2026-12-02 at 10.26.40 PM.jpeg"
+      },
+      {
+        "type": "image",
+        "src": "/media/era-axis/07.webp",
+        "w": 1600,
+        "h": 1200,
+        "source": "WhatsApp Image 2026-12-02 at 7.38.36 PM.jpeg"
+      },
+      {
+        "type": "image",
+        "src": "/media/era-axis/08.webp",
+        "w": 810,
+        "h": 1080,
+        "source": "WhatsApp Image 2026-12-02 at 10.26.37 PM.jpeg"
+      }
+    ],
+    "waaw": [
+      {
+        "type": "image",
+        "src": "/media/waaw/01.webp",
+        "w": 1600,
+        "h": 1200,
+        "source": "5947257299883724673.jpg"
+      },
+      {
+        "type": "image",
+        "src": "/media/waaw/02.webp",
+        "w": 960,
+        "h": 1280,
+        "source": "5915537196876238532.jpg"
+      },
+      {
+        "type": "image",
+        "src": "/media/waaw/03.webp",
+        "w": 600,
+        "h": 800,
+        "source": "5915537196876238549.jpg"
+      },
+      {
+        "type": "image",
+        "src": "/media/waaw/04.webp",
+        "w": 1280,
+        "h": 960,
+        "source": "5915537196876238563.jpg"
+      },
+      {
+        "type": "image",
+        "src": "/media/waaw/05.webp",
+        "w": 1280,
+        "h": 960,
+        "source": "5915537196876238570.jpg"
+      },
+      {
+        "type": "image",
+        "src": "/media/waaw/06.webp",
+        "w": 1280,
+        "h": 960,
+        "source": "5947257299883724748.jpg"
+      },
+      {
+        "type": "image",
+        "src": "/media/waaw/07.webp",
+        "w": 1280,
+        "h": 960,
+        "source": "5915537196876238512.jpg"
+      },
+      {
+        "type": "image",
+        "src": "/media/waaw/08.webp",
+        "w": 960,
+        "h": 1280,
+        "source": "5915537196876238536.jpg"
+      },
+      {
+        "type": "image",
+        "src": "/media/waaw/09.webp",
+        "w": 1280,
+        "h": 960,
+        "source": "5915537196876238567.jpg"
+      },
+      {
+        "type": "image",
+        "src": "/media/waaw/10.webp",
+        "w": 960,
+        "h": 1280,
+        "source": "5915537196876238574.jpg"
+      },
+      {
+        "type": "image",
+        "src": "/media/waaw/11.webp",
+        "w": 960,
+        "h": 1280,
+        "source": "5915537196876238552.jpg"
+      },
+      {
+        "type": "image",
+        "src": "/media/waaw/12.webp",
+        "w": 1280,
+        "h": 960,
+        "source": "5947257299883724809.jpg"
+      }
+    ],
+    "zanne": [
+      {
+        "type": "image",
+        "src": "/media/zanne/01.webp",
+        "w": 1600,
+        "h": 1200,
+        "source": "Copy of IMG_20230604_161837_480.jpg"
+      },
+      {
+        "type": "image",
+        "src": "/media/zanne/02.webp",
+        "w": 1600,
+        "h": 2133,
+        "source": "Copy of IMG_3996.jpeg"
+      },
+      {
+        "type": "image",
+        "src": "/media/zanne/03.webp",
+        "w": 1600,
+        "h": 2133,
+        "source": "Copy of IMG_20230624_150832_560.jpg"
+      },
+      {
+        "type": "image",
+        "src": "/media/zanne/04.webp",
+        "w": 1600,
+        "h": 1200,
+        "source": "Copy of IMG_4778.jpeg"
+      },
+      {
+        "type": "image",
+        "src": "/media/zanne/05.webp",
+        "w": 1600,
+        "h": 800,
+        "source": "Copy of IMG_20230624_154551_955.jpg"
+      },
+      {
+        "type": "image",
+        "src": "/media/zanne/06.webp",
+        "w": 1600,
+        "h": 1200,
+        "source": "Copy of IMG_4328.jpeg"
+      },
+      {
+        "type": "image",
+        "src": "/media/zanne/07.webp",
+        "w": 1600,
+        "h": 800,
+        "source": "Copy of DOC-20230513-WA0034_.jpg"
+      },
+      {
+        "type": "image",
+        "src": "/media/zanne/08.webp",
+        "w": 1600,
+        "h": 2133,
+        "source": "Copy of IMG_5048.jpeg"
+      },
+      {
+        "type": "image",
+        "src": "/media/zanne/09.webp",
+        "w": 1600,
+        "h": 800,
+        "source": "Copy of IMG_20230507_161320_989.jpg"
+      },
+      {
+        "type": "image",
+        "src": "/media/zanne/10.webp",
+        "w": 1600,
+        "h": 1200,
+        "source": "Copy of IMG_4782.jpeg"
+      },
+      {
+        "type": "image",
+        "src": "/media/zanne/11.webp",
+        "w": 1600,
+        "h": 800,
+        "source": "Copy of DOC-20230513-WA0042_.jpg"
+      },
+      {
+        "type": "image",
+        "src": "/media/zanne/12.webp",
+        "w": 1600,
+        "h": 727,
+        "source": "Screenshot_20230330-195508~2.png"
+      }
+    ],
+    "mastercard": [
+      {
+        "type": "image",
+        "src": "/media/mastercard/01.webp",
+        "w": 1080,
+        "h": 832,
+        "source": "2.png"
+      },
+      {
+        "type": "image",
+        "src": "/media/mastercard/02.webp",
+        "w": 1075,
+        "h": 1794,
+        "source": "12.png"
+      },
+      {
+        "type": "image",
+        "src": "/media/mastercard/03.webp",
+        "w": 1080,
+        "h": 1720,
+        "source": "11.png"
+      },
+      {
+        "type": "image",
+        "src": "/media/mastercard/04.webp",
+        "w": 1080,
+        "h": 746,
+        "source": "3.png"
+      },
+      {
+        "type": "image",
+        "src": "/media/mastercard/05.webp",
+        "w": 1600,
+        "h": 731,
+        "source": "15.png"
+      },
+      {
+        "type": "image",
+        "src": "/media/mastercard/06.webp",
+        "w": 1080,
+        "h": 1979,
+        "source": "16.png"
+      },
+      {
+        "type": "image",
+        "src": "/media/mastercard/07.webp",
+        "w": 1078,
+        "h": 2076,
+        "source": "18.png"
+      },
+      {
+        "type": "image",
+        "src": "/media/mastercard/08.webp",
+        "w": 1080,
+        "h": 1268,
+        "source": "7.png"
+      },
+      {
+        "type": "image",
+        "src": "/media/mastercard/09.webp",
+        "w": 1080,
+        "h": 1328,
+        "source": "8.png"
+      },
+      {
+        "type": "image",
+        "src": "/media/mastercard/10.webp",
+        "w": 1080,
+        "h": 1327,
+        "source": "1.png"
+      },
+      {
+        "type": "image",
+        "src": "/media/mastercard/11.webp",
+        "w": 1080,
+        "h": 2160,
+        "source": "13.png"
+      },
+      {
+        "type": "image",
+        "src": "/media/mastercard/12.webp",
+        "w": 1080,
+        "h": 1515,
+        "source": "4.png"
+      },
+      {
+        "type": "video",
+        "src": "/media/mastercard/21.mp4",
+        "source": "21.mp4"
+      }
+    ],
+    "time-project": [
+      {
+        "type": "image",
+        "src": "/media/time-project/01.webp",
+        "w": 1280,
+        "h": 960,
+        "source": "IMG_20230612_121055_397.jpg"
+      },
+      {
+        "type": "image",
+        "src": "/media/time-project/02.webp",
+        "w": 1280,
+        "h": 960,
+        "source": "IMG_20230612_121055_203.jpg"
+      },
+      {
+        "type": "image",
+        "src": "/media/time-project/03.webp",
+        "w": 1280,
+        "h": 960,
+        "source": "IMG_20230612_121055_745.jpg"
+      },
+      {
+        "type": "image",
+        "src": "/media/time-project/04.webp",
+        "w": 1280,
+        "h": 960,
+        "source": "IMG_20230612_121055_754.jpg"
+      },
+      {
+        "type": "image",
+        "src": "/media/time-project/05.webp",
+        "w": 1280,
+        "h": 960,
+        "source": "IMG_20230612_121055_880.jpg"
+      },
+      {
+        "type": "image",
+        "src": "/media/time-project/06.webp",
+        "w": 1280,
+        "h": 960,
+        "source": "IMG_20230612_121055_482.jpg"
+      },
+      {
+        "type": "image",
+        "src": "/media/time-project/07.webp",
+        "w": 1080,
+        "h": 810,
+        "source": "IMG_20230612_121104_722.jpg"
+      },
+      {
+        "type": "image",
+        "src": "/media/time-project/08.webp",
+        "w": 810,
+        "h": 1080,
+        "source": "IMG_20230612_121103_929.jpg"
+      },
+      {
+        "type": "image",
+        "src": "/media/time-project/09.webp",
+        "w": 1280,
+        "h": 640,
+        "source": "IMG_20230612_143509_335.jpg"
+      },
+      {
+        "type": "image",
+        "src": "/media/time-project/10.webp",
+        "w": 640,
+        "h": 1280,
+        "source": "IMG_20230612_143500_444.jpg"
+      },
+      {
+        "type": "image",
+        "src": "/media/time-project/11.webp",
+        "w": 1280,
+        "h": 640,
+        "source": "IMG_20230612_143519_847.jpg"
+      },
+      {
+        "type": "image",
+        "src": "/media/time-project/12.webp",
+        "w": 1280,
+        "h": 960,
+        "source": "IMG_20230612_121055_122.jpg"
+      }
+    ],
+    "teaching": [
+      {
+        "type": "image",
+        "src": "/media/teaching/01.webp",
+        "w": 1600,
+        "h": 751,
+        "source": "1.png"
+      },
+      {
+        "type": "image",
+        "src": "/media/teaching/02.webp",
+        "w": 1600,
+        "h": 742,
+        "source": "3.png"
+      },
+      {
+        "type": "image",
+        "src": "/media/teaching/03.webp",
+        "w": 1600,
+        "h": 753,
+        "source": "5.png"
+      }
+    ]
+  }
+}
