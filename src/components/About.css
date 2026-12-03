@@ -1,0 +1,14 @@
+.about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(32px, 6vw, 80px); align-items: start; }
+.about-grid h2 { margin-bottom: 24px; }
+.about-text { display: grid; gap: 16px; }
+.about-edu { display: grid; gap: 12px; list-style: none; padding: 0; margin: 32px 0 0; }
+.about-edu li { padding: 16px 18px; }
+.about-edu strong { display: block; font-weight: 500; }
+.about-edu span { color: var(--muted); font-size: 0.95rem; }
+.stats { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; list-style: none; margin: 0; padding: 0; }
+.stat { padding: 24px; display: flex; flex-direction: column; gap: 8px; }
+.stat-value { font-family: var(--font-display); font-size: clamp(2.5rem, 5vw, 3.5rem); letter-spacing: -0.03em; line-height: 1; color: var(--accent); font-variant-numeric: tabular-nums; }
+.stat-label { color: var(--muted); font-size: 0.95rem; }
+
+@media (max-width: 820px) { .about-grid { grid-template-columns: 1fr; } }
+@media (max-width: 420px) { .stats { grid-template-columns: 1fr; } }
