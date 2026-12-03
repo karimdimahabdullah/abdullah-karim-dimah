@@ -28,7 +28,10 @@ export default function ProjectDialog({ project, onClose }) {
       ref={ref}
       className="project-dialog"
       aria-labelledby="project-title"
-      onClose={onClose}
+      onClose={() => {
+        setLightbox(null)
+        onClose()
+      }}
       onCancel={(e) => {
         if (shown) {
           e.preventDefault()
