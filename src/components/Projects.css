@@ -1,0 +1,19 @@
+.projects-lead { margin-top: 16px; }
+.row-arrows { display: flex; gap: 8px; }
+.row-arrows button { display: grid; place-items: center; width: 44px; height: 44px; border: 0; border-radius: 50%; background: var(--surface); box-shadow: var(--shadow); cursor: pointer; }
+
+.folder-row { display: flex; gap: 24px; overflow-x: auto; overscroll-behavior-x: contain; scroll-snap-type: x mandatory; list-style: none; margin: 0; padding: 40px max(20px, calc((100% - var(--max)) / 2)) 32px; scroll-padding-inline: max(20px, calc((100% - var(--max)) / 2)); scrollbar-width: thin; }
+.folder-row > li { flex: 0 0 clamp(260px, 30vw, 340px); scroll-snap-align: start; opacity: 0; transform: translateX(48px); transition: opacity 0.6s var(--ease), transform 0.6s var(--ease); transition-delay: calc(var(--i) * 70ms); }
+.folder-row[data-in='true'] > li { opacity: 1; transform: none; }
+
+.folder { position: relative; display: block; aspect-ratio: 4 / 3.4; perspective: 900px; color: var(--ink); text-decoration: none; }
+.folder:focus-visible { outline-offset: 6px; }
+.folder-back { position: absolute; inset: 14% 0 0; border-radius: 4px 12px 12px 12px; background: #dbe4fb; }
+.folder-tab { position: absolute; bottom: 100%; left: 0; height: 28px; padding: 4px 14px; border-radius: 10px 10px 0 0; background: #dbe4fb; color: #334155; font-size: 0.8rem; }
+.folder-paper { position: absolute; top: 20%; left: 7%; width: 86%; height: 58%; object-fit: cover; border-radius: 8px; box-shadow: 0 6px 16px -8px rgba(15, 23, 42, 0.4); transition: transform 0.5s var(--ease); }
+.folder-paper--text { display: grid; place-items: start center; padding: 14px 16px; background: var(--surface); color: var(--accent); font-family: var(--font-display); font-size: 1.05rem; line-height: 1.2; text-align: center; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.folder-front { position: absolute; inset: auto 0 0; height: 58%; display: flex; flex-direction: column; justify-content: flex-end; gap: 4px; padding: 18px; border-radius: 12px; background: linear-gradient(#ffffff, #eef2fe); box-shadow: var(--shadow); transform-origin: bottom center; transition: transform 0.5s var(--ease); }
+.folder:hover .folder-front, .folder:focus-visible .folder-front { transform: rotateX(-22deg); }
+.folder:hover .folder-paper, .folder:focus-visible .folder-paper { transform: translateY(-18px); }
+.folder-title { font-family: var(--font-display); font-size: 1.35rem; line-height: 1.1; letter-spacing: -0.01em; }
+.folder-role { color: var(--muted); font-size: 0.9rem; }
