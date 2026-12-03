@@ -44,7 +44,12 @@ export default function App() {
       const next = readSlug()
       const apply = () => flushSync(() => setSlug(next))
       const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches
-      if (document.startViewTransition && !reduce) document.startViewTransition(apply)
+      if (document.startViewTransition && !reduce) {
+        // a quick second hash change skips the running transition; that rejection is expected, not an error
+        const t = document.startViewTransition(apply)
+        t.ready.catch(() => {})
+        t.finished.catch(() => {})
+      }
       else apply()
     }
     window.addEventListener('hashchange', onHash)
