@@ -10,23 +10,16 @@ export default function Certificates() {
   return (
     <section id="certificates" className="section">
       <div className="container">
-        <header className="section-head">
-          <div>
-            <p className="eyebrow">Certificates</p>
-            <h2>Certificates & letters</h2>
-          </div>
-          <p className="lead">View any certificate in your browser or download the PDF.</p>
-        </header>
+        <h2 className="section-title">Certificates & letters. <span className="muted">View each one in your browser or download the PDF.</span></h2>
         <ul ref={ref} className="cert-grid" data-in={inView}>
           {certificates.map((c, i) => (
             <li key={c.slug} className="cert card" style={{ '--i': i, '--n': certificates.length }}>
               <img className="cert-logo" src={c.logo} alt={`${c.issuer} logo`} loading="lazy" />
-              <p className="cert-issuer">{c.issuer}</p>
               <h3>{c.title}</h3>
-              <p className="cert-date">{c.date}</p>
+              <p className="cert-date">{c.issuer} · {c.date}</p>
               <div className="cert-actions">
                 <a className="btn btn-ghost" href={c.file} target="_blank" rel="noopener">View<span className="visually-hidden"> {c.title}</span></a>
-                <a className="btn btn-primary" href={c.file} download><DownloadIcon />Download<span className="visually-hidden"> {c.title}</span></a>
+                <a className="btn btn-ghost" href={c.file} download><DownloadIcon />Download<span className="visually-hidden"> {c.title}</span></a>
               </div>
             </li>
           ))}

@@ -63,6 +63,7 @@ export default function SearchDialog({ open, onClose }) {
         <SearchIcon />
         <input
           type="search"
+          name="q"
           aria-label="Search projects, courses and certificates"
           role="combobox"
           aria-expanded={results.length > 0}

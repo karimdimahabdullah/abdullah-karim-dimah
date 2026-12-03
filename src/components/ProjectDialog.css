@@ -9,6 +9,7 @@ html:has(dialog[open]) { overflow: hidden; }
 .pd-head { padding: 32px 32px 24px; }
 .pd-head h2 { font-size: clamp(2rem, 4vw, 3rem); }
 .pd-role { margin-top: 8px; color: var(--muted); }
+.pd-meta { margin-top: 2px; color: var(--muted); font-size: 0.9rem; }
 .pd-cover { width: calc(100% - 64px); height: auto; margin: 0 32px; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 12px; }
 
 .pd-body { display: grid; gap: 28px; max-width: 760px; padding: 32px; }

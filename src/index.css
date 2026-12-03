@@ -32,7 +32,16 @@ button { font: inherit; color: inherit; }
 .container { width: min(100% - 40px, var(--max)); margin-inline: auto; }
 .section { padding-block: clamp(72px, 10vw, 128px); }
 .section-head { display: flex; justify-content: space-between; align-items: end; flex-wrap: wrap; gap: 24px; margin-bottom: 48px; }
-.eyebrow { font-size: 0.8rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); margin-bottom: 16px; }
+.section-head .section-title { margin-bottom: 0; }
+/* two-tone heading: the statement in ink, its continuation in muted, same size and weight */
+.section-title { max-width: 32ch; margin-bottom: 48px; font-size: clamp(1.9rem, 3.6vw, 2.75rem); line-height: 1.12; text-wrap: balance; }
+.section-title .muted { color: var(--muted); }
+.band { background: #eef2f7; }
+.band .section-title .muted { color: #526075; }
+
+::selection { background: rgba(26, 75, 224, 0.18); color: var(--ink); }
+input { caret-color: var(--accent); }
+html { scrollbar-color: #c3cbd8 transparent; }
 .lead { color: var(--muted); font-size: 1.125rem; max-width: 60ch; }
 
 .btn { display: inline-flex; align-items: center; gap: 8px; height: 44px; padding: 0 18px; border: 0; border-radius: 8px; text-decoration: none; font-weight: 500; cursor: pointer; transition: transform 0.2s var(--ease), background 0.2s; }

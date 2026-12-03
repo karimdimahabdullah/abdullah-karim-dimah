@@ -6,6 +6,9 @@ export function SearchIcon() {
 export function ArrowIcon({ dir = 'right' }) {
   return <svg {...base} style={dir === 'left' ? { transform: 'scaleX(-1)' } : undefined}><path d="M5 12h14M13 6l6 6-6 6" /></svg>
 }
+export function MenuIcon() {
+  return <svg {...base}><path d="M4 7h16M4 12h16M4 17h16" /></svg>
+}
 export function CloseIcon() {
   return <svg {...base}><path d="M6 6l12 12M18 6 6 18" /></svg>
 }

@@ -18,13 +18,7 @@ export default function Courses() {
   return (
     <section id="courses" className="section">
       <div className="container">
-        <header className="section-head">
-          <div>
-            <p className="eyebrow">Courses</p>
-            <h2>What I’ve studied</h2>
-          </div>
-          <p className="lead">BSc Electrical and Electronic Engineering at UMaT, Years 1 to 3. Cumulative weighted average 80.20 (First Class).</p>
-        </header>
+        <h2 className="section-title">What I’ve studied. <span className="muted">BSc Electrical and Electronic Engineering at UMaT, Years 1 to 3, with a CWA of 80.20 (First Class).</span></h2>
         <div className="course-grid">
           {core.map((g, i) => (
             <Reveal key={g.title} className="course-group card" delay={i * 80}>

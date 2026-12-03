@@ -1,10 +1,11 @@
 import { useState } from 'react'
 import { site } from '../content.js'
-import { DownloadIcon, SearchIcon } from './Icons.jsx'
+import { CloseIcon, DownloadIcon, MenuIcon, SearchIcon } from './Icons.jsx'
 import './Nav.css'
 
 const links = [
   ['About', '#about'],
+  ['Skills', '#skills'],
   ['Experience', '#experience'],
   ['Projects', '#projects'],
   ['Courses', '#courses'],
@@ -19,8 +20,8 @@ export default function Nav({ onSearch }) {
       <div className="container nav-inner">
         <a href="#top" className="nav-brand">{site.name}</a>
         <nav aria-label="Sections">
-          <button className="btn btn-ghost nav-menu" aria-expanded={open} aria-controls="nav-links" onClick={() => setOpen((o) => !o)}>
-            Menu
+          <button className="btn btn-ghost nav-menu" aria-expanded={open} aria-controls="nav-links" aria-label="Menu" onClick={() => setOpen((o) => !o)}>
+            {open ? <CloseIcon /> : <MenuIcon />}
           </button>
           <ul id="nav-links" className="nav-links" data-open={open}>
             {links.map(([label, href]) => (

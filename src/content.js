@@ -362,3 +362,55 @@ export const certificates = [
   { slug: 'techcrush', title: 'Backend Development (15-week bootcamp)', issuer: 'TechCrush', date: '22 Oct 2026', file: '/certificates/techcrush-backend-development.pdf', logo: '/logos/techcrush.png' },
   { slug: 'ymp', title: 'Member of Parliament, Sissala East (appointment)', issuer: 'Youth Model Parliament', date: '27 Sep 2022', file: '/certificates/youth-model-parliament-appointment.pdf', logo: '/logos/ymp.png' },
 ]
+
+export const skills = [
+  {
+    title: 'Electrical installation',
+    size: 'large',
+    summary: 'Domestic wiring and testing on live sites, learned from technicians and then done on my own.',
+    points: [
+      'Sockets, lighting, water heaters, fan and AC circuits',
+      'Consumer distribution boards and full-house earthing',
+      'Continuity and earth testing',
+      'Pole installation and conductor stringing',
+      'Reading electrical engineering drawings',
+    ],
+    evidence: { text: 'Find X Power Systems', project: 'find-x-power' },
+  },
+  {
+    title: 'Embedded systems & Arduino',
+    size: 'large',
+    summary: 'Prototypes built with sensors and Arduino, then taught to hundreds of students.',
+    points: ['Sonar system', 'LDR street-light switch', 'Automatic dustbin', 'Automatic irrigation for dry-season crops'],
+    image: '/media/waaw/01.webp',
+    evidence: { text: 'WAAW Foundation', project: 'waaw' },
+  },
+  {
+    title: 'Backend development',
+    size: 'small',
+    summary: 'Rental lifecycle logic for a team-built web app.',
+    tools: ['Node.js', 'Express', 'MongoDB', 'REST APIs', 'Git', 'Postman'],
+    evidence: { text: 'RentIt', project: 'rentit' },
+  },
+  {
+    title: 'Engineering software',
+    size: 'small',
+    summary: 'Simulation, design and analysis tools from coursework.',
+    tools: ['MATLAB & Simulink', 'NI LabVIEW', 'Proteus', 'ProfiCAD', 'Minitab', 'Python', 'C++ (basic)'],
+    evidence: { text: 'UMaT coursework', href: '#courses' },
+  },
+  {
+    title: 'Teaching',
+    size: 'small',
+    summary: 'Science and Arduino classes for basic, junior high and senior high students.',
+    tools: ['Lesson planning', 'Slide design', 'Exam preparation'],
+    evidence: { text: 'School teaching', project: 'teaching' },
+  },
+  {
+    title: 'Leadership',
+    size: 'small',
+    summary: 'Co-founded an education program and led election and project teams.',
+    tools: ['Program management', 'Team leadership', 'Community outreach'],
+    evidence: { text: 'Zanne Educational Program', project: 'zanne' },
+  },
+]

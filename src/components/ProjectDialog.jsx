@@ -56,9 +56,9 @@ export default function ProjectDialog({ project, onClose }) {
           <div className="pd-content" inert={Boolean(shown)}>
           <button className="pd-close" onClick={onClose} aria-label="Close project"><CloseIcon /></button>
           <header className="pd-head">
-            <p className="eyebrow">{project.org} · {project.period}</p>
             <h2 id="project-title">{project.title}</h2>
             <p className="pd-role">{project.role}</p>
+            <p className="pd-meta">{project.org} · {project.period}</p>
           </header>
 
           {images[0] && (

@@ -17,7 +17,9 @@
   .nav-search-label, .nav-search kbd { display: none; }
 }
 @media (max-width: 520px) {
-  .nav-inner { gap: 12px; }
+  .nav-inner { gap: 8px; }
+  .nav-menu, .nav-search { width: 40px; height: 40px; padding: 0; justify-content: center; }
   .nav-brand { font-size: 1rem; }
-  .nav-actions .btn-primary { display: none; }
+  .nav-actions .btn { height: 40px; padding: 0 12px; }
+  .nav-actions .nav-search { padding: 0; }
 }

@@ -14,11 +14,7 @@ export default function Projects({ openSlug }) {
   return (
     <section id="projects" className="section">
       <div className="container section-head">
-        <div>
-          <p className="eyebrow">Projects</p>
-          <h2>Projects I’ve worked on</h2>
-          <p className="lead projects-lead">Open a folder to see what each project was and what I did.</p>
-        </div>
+        <h2 className="section-title">Projects. <span className="muted">Open a folder to see what each one was and what I did.</span></h2>
         <div className="row-arrows">
           <button onClick={() => scroll(-1)} aria-label="Scroll projects left"><ArrowIcon dir="left" /></button>
           <button onClick={() => scroll(1)} aria-label="Scroll projects right"><ArrowIcon /></button>

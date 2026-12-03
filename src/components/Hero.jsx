@@ -8,8 +8,8 @@ export default function Hero({ onSearch }) {
   return (
     <section id="top" className="hero container">
       <div className="hero-text">
-        <p className="eyebrow">{site.title}</p>
         <h1 className="hero-name">{site.name}</h1>
+        <p className="hero-role">{site.title} · CWA 80.20, First Class</p>
         <p className="lead">{site.tagline}</p>
         <div className="hero-actions">
           {site.cv && <a className="btn btn-primary" href={site.cv} download><DownloadIcon />Download CV</a>}

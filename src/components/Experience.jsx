@@ -7,13 +7,7 @@ export default function Experience() {
   return (
     <section id="experience" className="section">
       <div className="container">
-        <header className="section-head">
-          <div>
-            <p className="eyebrow">Experience</p>
-            <h2>Where I’ve worked</h2>
-          </div>
-          <p className="lead">Site work, teaching and community leadership, newest first.</p>
-        </header>
+        <h2 className="section-title">Where I’ve worked. <span className="muted">Site work, teaching and community leadership, newest first.</span></h2>
         <ol className="timeline">
           {experience.map((e) => (
             <Reveal as="li" key={e.id} className="timeline-item">

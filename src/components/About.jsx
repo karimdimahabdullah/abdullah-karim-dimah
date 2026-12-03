@@ -38,8 +38,7 @@ export default function About() {
     <section id="about" className="section">
       <div className="container about-grid">
         <Reveal>
-          <p className="eyebrow">About</p>
-          <h2>Engineer in training, teacher by habit.</h2>
+          <h2 className="section-title">Engineer in training. <span className="muted">Teacher by habit.</span></h2>
           <div className="about-text">
             {site.summary.map((p) => <p key={p} className="lead">{p}</p>)}
           </div>

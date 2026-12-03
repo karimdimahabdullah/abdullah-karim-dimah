@@ -43,3 +43,15 @@ test('CV may be absent (hidden) but never an empty string; email is empty or loo
   assert.ok(content.site.cv === null || content.site.cv.startsWith('/'))
   assert.ok(content.site.email === '' || /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(content.site.email))
 })
+
+test('skills: two large and four small, each with content and a real evidence link', () => {
+  const sizes = content.skills.map((s) => s.size)
+  assert.equal(sizes.filter((s) => s === 'large').length, 2)
+  assert.equal(sizes.filter((s) => s === 'small').length, 4)
+  for (const s of content.skills) {
+    assert.ok(s.title && s.summary, `${s.title} title/summary`)
+    assert.ok((s.points?.length || 0) + (s.tools?.length || 0) > 0, `${s.title} has points or tools`)
+    assert.ok(slugs.includes(s.evidence.project) || /^#[a-z]+$/.test(s.evidence.href ?? ''), `${s.title} evidence link`)
+    if (s.image) assert.ok(inPublic(s.image), s.image)
+  }
+})

@@ -11,6 +11,7 @@ import Hero from './components/Hero.jsx'
 import Nav from './components/Nav.jsx'
 import ProjectDialog from './components/ProjectDialog.jsx'
 import Projects from './components/Projects.jsx'
+import Skills from './components/Skills.jsx'
 import SearchDialog from './components/SearchDialog.jsx'
 
 const slugs = projects.map((p) => p.slug)
@@ -63,6 +64,7 @@ export default function App() {
       <main id="main">
         <Hero onSearch={openSearch} />
         <About />
+        <Skills />
         <Experience />
         <Projects openSlug={slug} />
         <Courses />
