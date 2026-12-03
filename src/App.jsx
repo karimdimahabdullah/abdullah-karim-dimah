@@ -3,6 +3,7 @@ import { flushSync } from 'react-dom'
 import { projects } from './content.js'
 import { projectSlugFromHash } from './route.js'
 import About from './components/About.jsx'
+import Certificates from './components/Certificates.jsx'
 import Courses from './components/Courses.jsx'
 import Experience from './components/Experience.jsx'
 import Footer from './components/Footer.jsx'
@@ -63,6 +64,7 @@ export default function App() {
         <Experience />
         <Projects openSlug={slug} />
         <Courses />
+        <Certificates />
       </main>
       <Footer />
       <ProjectDialog project={project} onClose={closeProject} />
